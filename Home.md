@@ -2,13 +2,13 @@
 
 **1.Introduction**
 
-        Information Technology (IT) departments are looking for cost-effective storage solutions that can offer performance, scalability, and reliability. As users on the network increase and the amount of data generated multiplies, the need for an optimized storage solution becomes essential. Network Attached Storage (NAS) is becoming a critical technology in this environment.
+Information Technology (IT) departments are looking for cost-effective storage solutions that can offer performance, scalability, and reliability. As users on the network increase and the amount of data generated multiplies, the need for an optimized storage solution becomes essential. Network Attached Storage (NAS) is becoming a critical technology in this environment.
 This motivates to create an IOT enabled device that can work and control like Network Attached Storage (NAS) Box easily with click of button. Also device can be monitored using Smartphone. 
 Network Attached Storage (NAS) Box using Raspberry Pi is a powerful easy-to-use network storage center for backup, synchronization, private cloud, and home entertainment. With the Notes Station, you can easily create digital notes on your private cloud and share with friends and colleagues at no extra cost.
 
 **1.1.	Problem Statement**
 
-        **To design and develop Network Attached Storage (NAS) Box using Raspberry Pi.**	
+**To design and develop Network Attached Storage (NAS) Box using Raspberry Pi.**	
  
 **1.2.	Current Issues / Constraints** 
 
@@ -17,7 +17,7 @@ Network Attached Storage (NAS) Box using Raspberry Pi is a powerful easy-to-use 
  
 **1.3.	Future Process Flow due to this Solution**
 
-        With modern hardware, having a dedicated machine for each specific task rapidly becomes an expensive and inefficient solution. Network Attached Storage (NAS) Box using Raspberry Pi allows you to install comprehensive applications and services on your Raspberry Pi, whenever you need them.
+With modern hardware, having a dedicated machine for each specific task rapidly becomes an expensive and inefficient solution. Network Attached Storage (NAS) Box using Raspberry Pi allows you to install comprehensive applications and services on your Raspberry Pi, whenever you need them.
 This product will reduce cost associated with running a dedicated computer to share files within a network.
 
 **1.4.	Additional Features**
